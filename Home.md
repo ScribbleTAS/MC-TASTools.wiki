@@ -1,5 +1,5 @@
 # Overview
-This mod provides a useful toolset for minecraft TASsing. This does not include Input recording and playback like in an emulator
+This mod provides a useful toolset for Minecraft TASsing. This does not include Input recording and playback like in an emulator
 ## Commands
 * Coming Soon!
 ## Features
