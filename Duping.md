@@ -1,7 +1,7 @@
 ## Overview
 Enables duping in MC-Forge, in **Singleplayer**.  
-It saves the items on the ground and the contains of the surrounding chests to a file in your MC-World-Folder called latest_dupe.txt
-`/tastools duping` to disable
+It saves the items on the ground and the contains of the surrounding chests to a file in your MC-World-Folder called latest_dupe.txt  
+`/tastools duping` to disable  
 Delete the latest_dupe.txt file to prevent the refilling mechanism.
 
 ## How it works:
