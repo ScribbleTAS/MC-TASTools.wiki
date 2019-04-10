@@ -4,4 +4,4 @@ This mod provides a useful toolset for Minecraft TASsing. This does not include 
 * Coming Soon!
 ## Features
 * [Duping](https://github.com/ScribbleLP/MC-TASTools/wiki/Duping)
-* [Keystrokes] (https://github.com/ScribbleLP/MC-TASTools/wiki/Keystrokes)
+* [Keystrokes](https://github.com/ScribbleLP/MC-TASTools/wiki/Keystrokes)
