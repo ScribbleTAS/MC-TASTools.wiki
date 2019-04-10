@@ -1,1 +1,1 @@
-[Home](https://github.com/ScribbleLP/MC-TASTools/wiki/home)
+Contributions by: ScribbleLP
