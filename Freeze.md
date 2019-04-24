@@ -2,9 +2,9 @@
 Freezes the player in place and saves the velocity
 `/freeze` to freeze, enter it again to unfreeze  
   
-Should work in multiplayer and LAN-Multiplayer.
+There is also a keybind for this under *TASTools* in the control settings.  
 
-Q: Why don't you use NBT tags to save the velocity?
+Q: Why don't you use NBT tags to save the velocity?  
 A: If you don't want velocity enabled for once, then you can quickly delete the textfile so velocity won't be applied.  
 With NBTtags, it wouldn't be so easy to change them.
 
@@ -18,20 +18,26 @@ If you set velocity to true, the velocity will be saved once you leave the world
 Freeze has to be enabled when joining the world to apply the velocity!  
 So:
 **velocity=true & freeze=false** -> Velocity won't be applied when joining the world... but it will be saved when leaving
-
+  
+Velocity will be saved in a text file in your world save folder under *latest_velocity.txt*. You can delete this file if you don't want the velocity to be applied and don't want to change the config just for that.  
+  
+  
+You can change the settings with `/tastools freeze` and `/tastools velocity` and it will automatically applied to the config.  
 ### Open to LAN
 NOT recommended
-Same as above, but: The config of the host will be used, to set it. If one of the clients is leaving, the velocity will be saved to a "[PlayerName]_velocity.txt". This file will be deleted once the player joins.  
-When the host leaves, it will be saved to latest_velocity.txt this file won't be deleted when joining  
+Same as above, but: The config of the host will be used, to set the freezing/unfreezing. If one of the clients is leaving, the velocity will be saved to a *[PlayerName]_velocity.txt*.  
+When the host leaves, it will be saved to *latest_velocity.txt*.  
+Changing settings with `/tastools freeze` and `/tastools velocity` will change the config in the host config.
   
 ### Dedicated Multiplayer
-Now the **Server** has it's own config, the admin has to change it.
+Now the **Server** has it's own config.
 Works the same way as the singleplayer
 
-**velocity=true and freeze=true** -> velocity will be saved when leaving and freeze will be applied when joining. When disabeling freeze, the velocity will be applied
+**velocity=true and freeze=true** -> velocity will be saved when leaving and freeze will be applied when starting the server. When disabeling freeze, the velocity will be reapplied
 
-Freeze has to be enabled when joining the world to apply the velocity!  
+The Freeze state has to be enabled when joining the server to apply the velocity!  
 So:
 **velocity=true & freeze=false** -> Velocity won't be applied when joining the world... but it will be saved when leaving
 
-Files will be saved in the world folder of the server... And will be deleted when joining.
+Files will be saved in the world folder of the server.
+`/tastools freeze` and `/tastools velocity` works also on the server and will change the serverconfig of tastools.
