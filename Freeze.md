@@ -31,7 +31,7 @@ Changing settings with `/tastools freeze` and `/tastools velocity` will change t
   
 ### Dedicated Multiplayer
 Now the **Server** has it's own config.
-Works the same way as the singleplayer
+Works the same way as the singleplayer  
 **You won't be able to freeze certain players, either everyone is frozen or no one!**
 
 **velocity=true and freeze=true** -> velocity will be saved when leaving and freeze will be applied when starting the server. When disabeling freeze, the velocity will be reapplied
