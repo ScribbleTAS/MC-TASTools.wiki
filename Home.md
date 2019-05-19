@@ -3,7 +3,7 @@ This mod provides a useful toolset for Minecraft TASsing. This does not include 
 ## Commands
 * `/tastools`
 * [`/freeze`](https://github.com/ScribbleLP/MC-TASTools/wiki/Freeze)
-* `/dragon`
+* [`/dragon`](https://github.com/ScribbleLP/MC-TASTools/wiki/Dragon)
 * [`/savestate`](https://github.com/ScribbleLP/MC-TASTools/wiki/Savestate)
 ## Features
 * [Duping](https://github.com/ScribbleLP/MC-TASTools/wiki/Duping)
