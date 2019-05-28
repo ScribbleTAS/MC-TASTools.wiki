@@ -42,11 +42,11 @@ A dedicated server on the other hand can't be restarted by a mod once it's fully
 Thats why on a dedicated server, it will load a savestate when the server **starts**!!
 So it would go:
 1. Player enters e.g. /savestate load
-2. Check if a savestate is available
-3. Write into the **server**config that it has to load on the next startup
-4. Shuttng down.
-5. Admin has to manually start the server
-6. Checks the **server**config and sets the flag to false
+2. Write into the **server**config that it has to load on the next startup
+3. Shuttng down.
+4. Admin has to manually start the server
+5. Checks the **server**config and sets the flag to false
+6. Check if a savestate is available, aborts when there is none
 7. Delete the world and copy from the savestates
 8. Load the world and start the server
 
