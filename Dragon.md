@@ -16,5 +16,6 @@ The phases are
 
 There are 2 more phases, but they somehow don't work, so I just excluded them...
 ### pre-1.9
-There are no fancy phases in these versions... So /dragon will just change the dragons target...
-There is a 1 in 2 chance this will be the player or a random coordinate
+There are no fancy phases in these versions... So /dragon will just change the dragons target to a random player, in singleplayer it will always charge you
+
+If you take a look at the console, it will print out the damage you have dealt to the dragon!
