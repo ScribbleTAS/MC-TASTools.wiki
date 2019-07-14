@@ -18,7 +18,7 @@ Delete the latest_dupe.txt file to prevent the refilling mechanism.
 
 Result: The Items are in your inventory and a copy of the items are on the ground.
 
-### ChetsDuping
+### ChestDuping
 1. Put the item(s) you want to dupe in 1 or more chests
 
 2. Press Esc and "Save and quit" to menu ->This saves the inventory of the player and the world.
