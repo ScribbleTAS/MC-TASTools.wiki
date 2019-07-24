@@ -47,6 +47,7 @@ The dupe would go:
 
 Result: Items are duped correctly like doing Alt+F4
 
+**You can also press the `I` Key by default... This will make you stop immediately since it's not possible to dupe while running**
 ## latest_dupe.txt
 The file should be located in your world folder in saves.  
 This paragraph explains the sections of the item. (Also pretty useful if you want to understand that part of the code)
