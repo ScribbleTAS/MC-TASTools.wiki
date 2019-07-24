@@ -63,7 +63,7 @@ This paragraph explains the sections of the item. (Also pretty useful if you wan
 **[]**=Enchantments (If there are none it will be displayed as [] or null depending on the version)  
   
 ### Ground
-`Item;0;88.5767276066086;76.0;-215.10442291743513;294;(item.hoeGold);1;16;I'm a custom name;[{lvl:2s,id:34s}];13;ScribbleLP`  
+`Item;0;88.5767276066086;76.0;-215.10442291743513;294;(item.hoeGold);1;16;I'm a custom name;[{lvl:2s,id:34s}];13;20`  
   
 **0**=Slot of the EntityId List (Unused)  
 **88.5767276066086**=X-Coordinate of the item  
@@ -76,4 +76,4 @@ This paragraph explains the sections of the item. (Also pretty useful if you wan
 **I'm a custom name**=Custom Name, this time it's not null!  
 **[{lvl:2s,id:34s}]**=Enchantments  
 **13**=Age of the item in ticks. Appearently an item lasts 6000 ticks before it despawns.  
-**20**= Pickup delay (Before was something with thrower but that is now fixed)
+**20**=Pickup delay (Before was something with thrower but that is now fixed)
