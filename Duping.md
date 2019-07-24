@@ -76,4 +76,4 @@ This paragraph explains the sections of the item. (Also pretty useful if you wan
 **I'm a custom name**=Custom Name, this time it's not null!  
 **[{lvl:2s,id:34s}]**=Enchantments  
 **13**=Age of the item in ticks. Appearently an item lasts 6000 ticks before it despawns.  
-**ScribbleLP**=Name of the thrower. If you e.g. break a block, the thrower will be "null"
+**20**= Pickup delay (Before was something with thrower but that is now fixed)
