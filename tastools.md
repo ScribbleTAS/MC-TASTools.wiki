@@ -10,6 +10,9 @@ Changes your config settings ingame... some of them are still in the config file
 *Singleplayer/LAN*: When entering a world, the player will be frozen in place until he enters /freeze or press the keybind  
 *Dedicated Multiplayer*: When starting the server, the freeze mode will be enabled... players can leave and join while in this mode and will still be frozen, until an operator disables it  
   
+`folder`:  
+Opens the folder where the Savestates get saved.  
+  
 `keystrokes`:  
 *Singleplayer*: Enables/Disables the keystrokes  
 *Multiplayer/LAN*: Add a playername and you can change his velocity settings  
