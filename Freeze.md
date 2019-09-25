@@ -7,7 +7,9 @@ There is also a keybind for this under *TASTools* in the control settings.
 Q: Why don't you use NBT tags to save the velocity?  
 A: If you don't want velocity enabled for once, then you can quickly delete the textfile so velocity won't be applied.  
 With NBTtags, it wouldn't be so easy to change them.
-
+  
+Currently in versions below 1.10, the falldistance will also be saved, so you get the correct falldamage applied  
+  
 ### Singleplayer
 If you set Freeze to true in the (client)config, the player will be frozen when joining the world.
 
