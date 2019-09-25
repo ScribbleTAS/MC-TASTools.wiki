@@ -7,6 +7,10 @@ There is also a keybind for this under *TASTools* in the control settings.
 Q: Why don't you use NBT tags to save the velocity?  
 A: If you don't want velocity enabled for once, then you can quickly delete the textfile so velocity won't be applied.  
 With NBTtags, it wouldn't be so easy to change them.
+
+Q: But other entities can still move, how do you call this frozen?
+A: Yes, only the player is frozen aka. he get's teleportet to the location 20 times/second.
+It's probably the simplest way to do this and it probably won't break other mods with this.
   
 Currently in versions below 1.10, the falldistance will also be saved, so you get the correct falldamage applied  
   
