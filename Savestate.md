@@ -13,8 +13,9 @@ If there is not, then check the config file and under the option `savestates` to
 It also works on multiplayer servers, but the difference is, that the server will use the [Freeze](https://github.com/ScribbleLP/MC-TASTools/wiki/Freeze) feature to freeze all players, while saving.  
   
 > **New with version 1.4**  
-A screenshot will be taken right before it savestates, and will be saved under the savestate folder. That way you know how where you savestated and don't have to search through your worlds. The same screenshot will be used as a world icon for > 1.9+...  
+> * A screenshot will be taken right before it savestates, and will be saved under the savestate folder. That way you know how where you savestated and don't have to search through your worlds. The same screenshot will be used as a world icon for > 1.9+...  
 **You have to enable this feature in the config file first!**  
+> * A command has been added to enable disable the savestate menu quickly. `/tastools pausemenu`
 
 ### Loading a Savestate
 Similar to Savestates, there are 2 options on how to do this. The first is `/savestate load` as an operator and the second is the Keybind `K`  
