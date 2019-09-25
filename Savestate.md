@@ -10,7 +10,11 @@ There are a number of ways to do this. The probably most unhandy one is entering
 You can also press a Keybind, the standard is `J`.  
 The third option is pressing ESC and there should be a "Make a Savestate" option in the gui.
 If there is not, then check the config file and under the option `savestates` to turn this on or off (in case you have problems with other mods).  
-It also works on multiplayer servers, but the difference is, that the server will use the [Freeze](https://github.com/ScribbleLP/MC-TASTools/wiki/Freeze) feature to freeze all players, while saving.
+It also works on multiplayer servers, but the difference is, that the server will use the [Freeze](https://github.com/ScribbleLP/MC-TASTools/wiki/Freeze) feature to freeze all players, while saving.  
+  
+> **New with version 1.4**  
+A screenshot will be taken right before it savestates, and will be saved under the savestate folder. That way you know how where you savestated and don't have to search through your worlds. The same screenshot will be used as a world icon for > 1.9+...  
+**You have to enable this feature in the config file first!**  
 
 ### Loading a Savestate
 Similar to Savestates, there are 2 options on how to do this. The first is `/savestate load` as an operator and the second is the Keybind `K`  
@@ -21,6 +25,9 @@ For this I didn't add an option in the gui.
 Savestates will get saved in `.minecraft/saves/savestates/<current-foldername>-Savestate<1-256>`
 For safety reasons I put the max amount of savestates in that folder to 256
 So if you are running full, just clear out that folder  
+  
+> **New with version 1.4**  
+Raised the savestate count from 256 to 300.  
   
 When you load a savestate the following things will happen:
 1. It searches through the savestates folder for the latest savestate (the folder with the highest number at the end)
