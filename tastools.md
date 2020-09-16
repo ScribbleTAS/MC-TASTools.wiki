@@ -19,12 +19,10 @@ Opens the folder where the Savestates get saved.
 `keytrokes [downLeft|downRight|upRIght|upLeft]`:  
 Change the position of the keystrokes... No Multiplayer support for this bc I'm lazy  
   
-`logo`:
+`gui`:
 Tired of this stupid potion in the hotbar? You can disable it!  
 Add a playername in Multiplayer and you can change his settings too!  
   
-> **New with version 1.4**  
-Changed `logo` to `gui`
   
 `reload`:  
 *Singleplayer*: Reload your config!  
@@ -33,7 +31,6 @@ Changed `logo` to `gui`
 `velocity`:  
 If that's disabled, the velocity won't be saved in the "latest_velocity" file.  
   
-> **New with version 1.4**:  
 `pausemenu`  
 Will enable/disable the "Make a Savestate" button in the pause menu. More [here](https://github.com/ScribbleLP/MC-TASTools/wiki/Savestate#saving-a-savestate)
   
