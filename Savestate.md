@@ -12,10 +12,11 @@ The third option is pressing ESC and there should be a "Make a Savestate" option
 If there is not, then check the config file and under the option `savestates` to turn this on or off (in case you have problems with other mods).  
 It also works on multiplayer servers, but the difference is, that the server will use the [Freeze](https://github.com/ScribbleLP/MC-TASTools/wiki/Freeze) feature to freeze all players, while saving.  
   
-> **New with version 1.4**  
-> * A screenshot will be taken right before it savestates, and will be saved under the savestate folder. That way you know how where you savestated and don't have to search through your worlds. The same screenshot will be used as a world icon for > 1.9+...  
+* When you play on big worlds, minecraft takes longer to save all the chunks... Therefore sometimes the savestate is not saved correctly. To fix this increase the time it takes to savestate with `/tastools savestatetime <time in milliseconds>`. The default is 5000 so 5 seconds maximum is 50000 and you shouldn't do anything below 1000
+
+* A screenshot will be taken right before it savestates, and will be saved under the savestate folder. That way you know how where you savestated and don't have to search through your worlds. The same screenshot will be used as a world icon for 1.9+...  
 **You have to enable this feature in the config file first!**  
-> * A command has been added to enable disable the savestate menu quickly. `/tastools pausemenu`
+* A command has been added to enable disable the savestate menu quickly. `/tastools pausemenu`
 
 ### Loading a Savestate
 Similar to Savestates, there are 2 options on how to do this. The first is `/savestate load` as an operator and the second is the Keybind `K`  
@@ -24,11 +25,9 @@ For this I didn't add an option in the gui.
 ### Folder structure
 **Singleplayer/LAN**  
 Savestates will get saved in `.minecraft/saves/savestates/<current-foldername>-Savestate<1-256>`
-For safety reasons I put the max amount of savestates in that folder to 256
+For safety reasons I put the max amount of savestates in that folder to 300.
 So if you are running full, just clear out that folder  
-  
-> **New with version 1.4**  
-Raised the savestate count from 256 to 300.  
+
   
 When you load a savestate the following things will happen:
 1. It searches through the savestates folder for the latest savestate (the folder with the highest number at the end)
