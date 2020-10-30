@@ -27,7 +27,7 @@ It also works on multiplayer servers, but the difference is, that the server wil
 
 ### Folder structure
 **Singleplayer/LAN**  
-Savestates will get saved in `.minecraft/saves/savestates/<current-foldername>-Savestate<1-256>`
+Savestates will get saved in `.minecraft/saves/savestates/<current-foldername>-Savestate<1-300>`
 For safety reasons I put the max amount of savestates in that folder to 300.
 So if you are running full, just clear out that folder  
 
