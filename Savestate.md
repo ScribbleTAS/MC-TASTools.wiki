@@ -1,9 +1,10 @@
 ### Overview
 Save your game without pressing save and quit! And load your game accordingly!  
 What essentially happens is that the mod copies the current worldsave into a different directory.  
-The logic behind the code is from bspkrs [WorldStateCheckpoints](https://github.com/bspkrs/WorldStateCheckpoints) which was originally from a person called MightyPork.  
+The logic behind the code is from bspkrs [WorldStateCheckpoints](https://github.com/bspkrs/WorldStateCheckpoints) which was originally from a person called MightyPork. _Edit: Since I've rewritten a lot of the savestate code, it looks nothing like the original anymore._ 
 The Main difference is, that this mod is focusing on saving and loading a savestate fast, rather than clicking to much around in a Gui.  
 Another difference is that this mod doesn't use multithreadding because it's not an absolute necessity (and I don't know how to get MT to work properly)
+_Edit: I got multithreadding to work!_
 
 ### Saving a Savestate
 There are a number of ways to do this. The probably most unhandy one is entering `/savestate save` as an operator  
