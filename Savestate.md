@@ -19,8 +19,11 @@ It also works on multiplayer servers, but the difference is, that the server wil
 * A command has been added to enable disable the savestate menu quickly. `/tastools pausemenu`
 
 ### Loading a Savestate
-Similar to Savestates, there are 2 options on how to do this. The first is `/savestate load` as an operator and the second is the Keybind `K`  
-For this I didn't add an option in the gui.
+* Similar to Savestates, there are 3 options on how to do this. The first is `/savestate load` as an operator and the second is the Keybind `K`.  
+
+* The third option is when dying and looking at the game over screen. There will be a button that lets you reload the savestate. This can be disabled with `/tastools gameover`  
+  
+* When you load a savestate, there will be a text for a few frames with "Loading a savestate". This is to fix a freezing issue caused by minecraft abruptly stopping... You can set the time until the savestate reloads in the config file under "loadstatetime"
 
 ### Folder structure
 **Singleplayer/LAN**  
